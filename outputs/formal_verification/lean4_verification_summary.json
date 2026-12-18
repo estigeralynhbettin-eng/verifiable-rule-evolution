@@ -1,0 +1,45 @@
+{
+  "toolchain": "Lean (version 4.16.0, x86_64-w64-windows-gnu, commit 128a1e6b0a82, Release)",
+  "total_lean_files": 4,
+  "total_loc": 523,
+  "sorry_admit_axiom_tokens_in_code": 0,
+  "custom_axioms_count": 0,
+  "kernel_axioms_used": [
+    "propext",
+    "Quot.sound"
+  ],
+  "verified_theorems": [
+    "Formal.SigmaSql.backendC_universal_equivalence",
+    "Formal.SigmaSql.backendC_never_unknown",
+    "Formal.SigmaSql.backendA_positive_fragment_sound",
+    "Formal.SigmaSql.backendA_filter_null_fn_drop",
+    "Formal.SigmaSql.backendB_null_guard_fp_trigger",
+    "Formal.SigmaSql.backendB_empty_lit_fp_trigger",
+    "Formal.Harness.gate1_blocks_all_phantom_actions",
+    "Formal.Harness.harness_admission_residual_iff",
+    "Formal.Harness.gate3_quarantines_zombie_rule_in_one_epoch",
+    "Formal.Harness.gate3_rolls_back_benign_drift_in_one_epoch"
+  ],
+  "files": [
+    {
+      "rel_path": "formal/Formal/HarnessSafety.lean",
+      "loc": 169,
+      "sha256_prefix16": "2eea12de647adb94"
+    },
+    {
+      "rel_path": "formal/Formal/SigmaSqlEquiv.lean",
+      "loc": 336,
+      "sha256_prefix16": "27eab6d61948d9fb"
+    },
+    {
+      "rel_path": "formal/Formal.lean",
+      "loc": 2,
+      "sha256_prefix16": "8d78fae9f476bf09"
+    },
+    {
+      "rel_path": "formal/Main.lean",
+      "loc": 16,
+      "sha256_prefix16": "def0f04536d13907"
+    }
+  ]
+}

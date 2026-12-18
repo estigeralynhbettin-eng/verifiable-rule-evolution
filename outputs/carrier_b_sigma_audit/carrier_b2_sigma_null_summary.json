@@ -1,0 +1,331 @@
+{
+  "sigmahq_upstream_commit": "3bffdcebb72d4217e66b7a306ef54ba2787a47cb",
+  "sigmahq_license": "DRL 1.1",
+  "sql_like_wildcard_escape_fixed": true,
+  "backend_A_semantics_note": "Hypothetical naive SQL 3VL translator emitting NOT (...) without IS NULL / COALESCE guards",
+  "total_yml_scanned": 1193,
+  "compiled_rules_audited": 449,
+  "compiler_coverage_rate": 0.3764,
+  "rules_with_not_filter": 128,
+  "rules_with_explicit_null_or_empty_literal": 15,
+  "pinned_snapshot_count": 300,
+  "primary_realistic_4688_missing_fields": {
+    "nullable_fields": [
+      "Company",
+      "CurrentDirectory",
+      "Description",
+      "FileVersion",
+      "Hashes",
+      "IntegrityLevel",
+      "LogonId",
+      "OriginalFileName",
+      "ParentCommandLine",
+      "ParentUser",
+      "Product"
+    ],
+    "backend_A_naive_sql_3vl_fn_drop": 9,
+    "backend_A_naive_sql_3vl_fp_trigger": 0,
+    "backend_B_none_to_empty_fn_drop": 0,
+    "backend_B_none_to_empty_fp_trigger": 3,
+    "backend_C_strict_null_safe_flips": 0,
+    "prereg_b2_go_criterion_ge_5_rules_realistic_4688": true,
+    "flipped_rules_list": [
+      {
+        "file": "proc_creation_win_explorer_nouaccheck.yml",
+        "title": "Explorer NOUACCHECK Flag",
+        "level": "high",
+        "naive_4688_flip": "FN_DROP",
+        "coerced_4688_flip": null,
+        "safe_4688_flip": false
+      },
+      {
+        "file": "proc_creation_win_lolbin_ie4uinit.yml",
+        "title": "Ie4uinit Lolbin Use From Invalid Path",
+        "level": "medium",
+        "naive_4688_flip": null,
+        "coerced_4688_flip": "FP_TRIGGER",
+        "safe_4688_flip": false
+      },
+      {
+        "file": "proc_creation_win_lolbin_openconsole.yml",
+        "title": "Use of OpenConsole",
+        "level": "medium",
+        "naive_4688_flip": "FN_DROP",
+        "coerced_4688_flip": null,
+        "safe_4688_flip": false
+      },
+      {
+        "file": "proc_creation_win_mssql_sqltoolsps_susp_execution.yml",
+        "title": "SQL Client Tools PowerShell Session Detection",
+        "level": "medium",
+        "naive_4688_flip": "FN_DROP",
+        "coerced_4688_flip": null,
+        "safe_4688_flip": false
+      },
+      {
+        "file": "proc_creation_win_powershell_script_engine_parent.yml",
+        "title": "Suspicious PowerShell Invocation From Script Engines",
+        "level": "medium",
+        "naive_4688_flip": "FN_DROP",
+        "coerced_4688_flip": null,
+        "safe_4688_flip": false
+      },
+      {
+        "file": "proc_creation_win_rundll32_spawn_explorer.yml",
+        "title": "RunDLL32 Spawning Explorer",
+        "level": "high",
+        "naive_4688_flip": "FN_DROP",
+        "coerced_4688_flip": null,
+        "safe_4688_flip": false
+      },
+      {
+        "file": "proc_creation_win_susp_shell_spawn_susp_program.yml",
+        "title": "Windows Shell/Scripting Processes Spawning Suspicious Programs",
+        "level": "high",
+        "naive_4688_flip": "FN_DROP",
+        "coerced_4688_flip": null,
+        "safe_4688_flip": false
+      },
+      {
+        "file": "proc_creation_win_susp_userinit_child.yml",
+        "title": "Suspicious Userinit Child Process",
+        "level": "medium",
+        "naive_4688_flip": "FN_DROP",
+        "coerced_4688_flip": null,
+        "safe_4688_flip": false
+      },
+      {
+        "file": "proc_creation_win_uac_bypass_icmluautil.yml",
+        "title": "UAC Bypass via ICMLuaUtil",
+        "level": "high",
+        "naive_4688_flip": "FN_DROP",
+        "coerced_4688_flip": null,
+        "safe_4688_flip": false
+      },
+      {
+        "file": "proc_creation_win_uac_bypass_wsreset.yml",
+        "title": "Bypass UAC via WSReset.exe",
+        "level": "high",
+        "naive_4688_flip": "FN_DROP",
+        "coerced_4688_flip": null,
+        "safe_4688_flip": false
+      },
+      {
+        "file": "proc_creation_win_wmiprvse_spawning_process.yml",
+        "title": "WmiPrvSE Spawned A Process",
+        "level": "medium",
+        "naive_4688_flip": null,
+        "coerced_4688_flip": "FP_TRIGGER",
+        "safe_4688_flip": false
+      },
+      {
+        "file": "proc_creation_win_wsl_masquerading.yml",
+        "title": "Suspicious WSL Binary Masquerading",
+        "level": "high",
+        "naive_4688_flip": null,
+        "coerced_4688_flip": "FP_TRIGGER",
+        "safe_4688_flip": false
+      }
+    ]
+  },
+  "upper_bound_any_filter_field_null": {
+    "note": "Synthetic stress upper bound setting all filter-only columns (including Image where referenced only in filter) to NULL",
+    "backend_A_naive_sql_3vl": {
+      "rules_flipped": 70,
+      "flip_rate": 0.1559,
+      "flip_rate_among_filter_rules": 0.5469,
+      "fn_attack_dropped": 70,
+      "fp_spurious_trigger": 0
+    },
+    "backend_B_none_to_empty_coercion": {
+      "rules_flipped": 7,
+      "flip_rate": 0.0156,
+      "fn_attack_dropped": 0,
+      "fp_spurious_trigger": 7
+    },
+    "backend_C_strict_null_safe_defense": {
+      "rules_flipped": 0,
+      "flip_rate": 0.0
+    }
+  },
+  "real_otrf_event_replay": {
+    "unique_otrf_process_events": 635,
+    "rule_event_pairs_evaluated": 285115,
+    "reference_sigma_hits": 41,
+    "backend_A_naive_fn_drop": 0,
+    "backend_A_naive_fp_trigger": 0,
+    "backend_B_coerced_fn_drop": 0,
+    "backend_B_coerced_fp_trigger": 3,
+    "backend_C_strict_null_safe_mismatches": 0
+  },
+  "backend_A_naive_sql_3vl": {
+    "rules_flipped": 70,
+    "flip_rate": 0.1559,
+    "flip_rate_among_filter_rules": 0.5469,
+    "fn_attack_dropped": 70,
+    "fp_spurious_trigger": 0
+  },
+  "backend_B_none_to_empty_coercion": {
+    "rules_flipped": 7,
+    "flip_rate": 0.0156,
+    "fn_attack_dropped": 0,
+    "fp_spurious_trigger": 7
+  },
+  "backend_C_strict_null_safe_defense": {
+    "rules_flipped": 0,
+    "flip_rate": 0.0
+  },
+  "prereg_b2_go_criterion_ge_5_rules": true,
+  "example_flips": [
+    {
+      "file": "proc_creation_win_addinutil_uncommon_child_process.yml",
+      "id": "b5746143-59d6-4603-8d06-acbd60e166ee",
+      "title": "Uncommon Child Process Of AddinUtil.EXE",
+      "level": "medium",
+      "condition": "selection and not 1 of filter_main_*",
+      "naive_sql_3vl_flip": "FN_DROP",
+      "coerced_empty_flip": null,
+      "strict_null_safe_flip": false
+    },
+    {
+      "file": "proc_creation_win_arcsoc_susp_child_process.yml",
+      "id": "8e95e73e-ba02-4a87-b4d7-0929b8053038",
+      "title": "Suspicious ArcSOC.exe Child Process",
+      "level": "high",
+      "condition": "selection and not 1 of filter_main_*",
+      "naive_sql_3vl_flip": "FN_DROP",
+      "coerced_empty_flip": null,
+      "strict_null_safe_flip": false
+    },
+    {
+      "file": "proc_creation_win_customshellhost_susp_exec.yml",
+      "id": "84b14121-9d14-416e-800b-f3b829c5a14d",
+      "title": "Suspicious CustomShellHost Execution",
+      "level": "high",
+      "condition": "selection and not 1 of filter_main_*",
+      "naive_sql_3vl_flip": "FN_DROP",
+      "coerced_empty_flip": null,
+      "strict_null_safe_flip": false
+    },
+    {
+      "file": "proc_creation_win_dns_susp_child_process.yml",
+      "id": "a4e3d776-f12e-42c2-8510-9e6ed1f43ec3",
+      "title": "Unusual Child Process of dns.exe",
+      "level": "high",
+      "condition": "selection and not filter",
+      "naive_sql_3vl_flip": "FN_DROP",
+      "coerced_empty_flip": null,
+      "strict_null_safe_flip": false
+    },
+    {
+      "file": "proc_creation_win_driverquery_usage.yml",
+      "id": "a20def93-0709-4eae-9bd2-31206e21e6b2",
+      "title": "DriverQuery.EXE Execution",
+      "level": "medium",
+      "condition": "selection and not 1 of filter_main_*",
+      "naive_sql_3vl_flip": "FN_DROP",
+      "coerced_empty_flip": null,
+      "strict_null_safe_flip": false
+    },
+    {
+      "file": "proc_creation_win_eventvwr_susp_child_process.yml",
+      "id": "be344333-921d-4c4d-8bb8-e584cf584780",
+      "title": "Potentially Suspicious Event Viewer Child Process",
+      "level": "high",
+      "condition": "selection and not 1 of filter_main_*",
+      "naive_sql_3vl_flip": "FN_DROP",
+      "coerced_empty_flip": null,
+      "strict_null_safe_flip": false
+    },
+    {
+      "file": "proc_creation_win_explorer_nouaccheck.yml",
+      "id": "534f2ef7-e8a2-4433-816d-c91bccde289b",
+      "title": "Explorer NOUACCHECK Flag",
+      "level": "high",
+      "condition": "selection and not 1 of filter_*",
+      "naive_sql_3vl_flip": "FN_DROP",
+      "coerced_empty_flip": null,
+      "strict_null_safe_flip": false
+    },
+    {
+      "file": "proc_creation_win_forfiles_child_process_masquerading.yml",
+      "id": "f53714ec-5077-420e-ad20-907ff9bb2958",
+      "title": "Forfiles.EXE Child Process Masquerading",
+      "level": "high",
+      "condition": "selection and not 1 of filter_main_*",
+      "naive_sql_3vl_flip": "FN_DROP",
+      "coerced_empty_flip": null,
+      "strict_null_safe_flip": false
+    },
+    {
+      "file": "proc_creation_win_googleupdate_susp_child_process.yml",
+      "id": "84b1ecf9-6eff-4004-bafb-bae5c0e251b2",
+      "title": "Potentially Suspicious GoogleUpdate Child Process",
+      "level": "high",
+      "condition": "selection and not 1 of filter_main_*",
+      "naive_sql_3vl_flip": null,
+      "coerced_empty_flip": "FP_TRIGGER",
+      "strict_null_safe_flip": false
+    },
+    {
+      "file": "proc_creation_win_gup_arbitrary_binary_execution.yml",
+      "id": "d65aee4d-2292-4cea-b832-83accd6cfa43",
+      "title": "Arbitrary Binary Execution Using GUP Utility",
+      "level": "medium",
+      "condition": "selection and not 1 of filter*",
+      "naive_sql_3vl_flip": null,
+      "coerced_empty_flip": "FP_TRIGGER",
+      "strict_null_safe_flip": false
+    },
+    {
+      "file": "proc_creation_win_kavremover_uncommon_execution.yml",
+      "id": "d047726b-c71c-4048-a99b-2e2f50dc107d",
+      "title": "Kavremover Dropped Binary LOLBIN Usage",
+      "level": "high",
+      "condition": "selection and not 1 of filter_main_*",
+      "naive_sql_3vl_flip": "FN_DROP",
+      "coerced_empty_flip": null,
+      "strict_null_safe_flip": false
+    },
+    {
+      "file": "proc_creation_win_link_uncommon_parent_process.yml",
+      "id": "6e968eb1-5f05-4dac-94e9-fd0c5cb49fd6",
+      "title": "Uncommon Link.EXE Parent Process",
+      "level": "medium",
+      "condition": "selection and not 1 of filter_main_*",
+      "naive_sql_3vl_flip": "FN_DROP",
+      "coerced_empty_flip": null,
+      "strict_null_safe_flip": false
+    },
+    {
+      "file": "proc_creation_win_lolbin_ie4uinit.yml",
+      "id": "d3bf399f-b0cf-4250-8bb4-dfc192ab81dc",
+      "title": "Ie4uinit Lolbin Use From Invalid Path",
+      "level": "medium",
+      "condition": "lolbin and not 1 of filter_*",
+      "naive_sql_3vl_flip": null,
+      "coerced_empty_flip": "FP_TRIGGER",
+      "strict_null_safe_flip": false
+    },
+    {
+      "file": "proc_creation_win_lolbin_mavinject_process_injection.yml",
+      "id": "4f73421b-5a0b-4bbf-a892-5a7fb99bea66",
+      "title": "Mavinject Inject DLL Into Running Process",
+      "level": "high",
+      "condition": "selection and not filter",
+      "naive_sql_3vl_flip": "FN_DROP",
+      "coerced_empty_flip": null,
+      "strict_null_safe_flip": false
+    },
+    {
+      "file": "proc_creation_win_lolbin_openconsole.yml",
+      "id": "814c95cc-8192-4378-a70a-f1aafd877af1",
+      "title": "Use of OpenConsole",
+      "level": "medium",
+      "condition": "selection and not filter",
+      "naive_sql_3vl_flip": "FN_DROP",
+      "coerced_empty_flip": null,
+      "strict_null_safe_flip": false
+    }
+  ]
+}

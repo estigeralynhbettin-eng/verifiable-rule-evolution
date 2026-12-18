@@ -1,0 +1,600 @@
+{
+  "protocol_disclosure": "Full-coverage human author review across 27 blind-coded papers (11 fields = 297 judgments), 14 draft spot-checks (3 fields = 42 judgments), and 40 domain-neutralized opaque JV-Bench items (JVR-01..40), conducted via bilingual evidence workbench with preliminary LLM-assisted (Gemini) evidence dossiers.",
+  "blind_27_papers": {
+    "completed_papers": 27,
+    "pooled_all_297_judgments": {
+      "n": 297,
+      "raw_agree": 0.835,
+      "cohen_kappa": 0.8201,
+      "gwet_ac1": 0.8303
+    },
+    "macro_cohen_kappa_11_fields": 0.707,
+    "macro_gwet_ac1_11_fields": 0.777,
+    "peer_reviewed_subset_pooled": {
+      "n": 110,
+      "raw_agree": 0.8273,
+      "cohen_kappa": 0.8106,
+      "gwet_ac1": 0.8217
+    },
+    "preprint_subset_pooled": {
+      "n": 187,
+      "raw_agree": 0.8396,
+      "cohen_kappa": 0.8253,
+      "gwet_ac1": 0.835
+    },
+    "by_field": {
+      "domain_scope": {
+        "n": 27,
+        "raw_agree": 1.0,
+        "cohen_kappa": 1.0,
+        "gwet_ac1": 1.0
+      },
+      "defense_task_class": {
+        "n": 27,
+        "raw_agree": 0.8148,
+        "cohen_kappa": 0.7739,
+        "gwet_ac1": 0.7788
+      },
+      "has_cross_episode_persistent_state": {
+        "n": 27,
+        "raw_agree": 0.8148,
+        "cohen_kappa": 0.6897,
+        "gwet_ac1": 0.7372
+      },
+      "persistent_artifact_type": {
+        "n": 27,
+        "raw_agree": 0.9259,
+        "cohen_kappa": 0.8841,
+        "gwet_ac1": 0.9119
+      },
+      "write_path_exposure": {
+        "n": 27,
+        "raw_agree": 0.6667,
+        "cohen_kappa": 0.5061,
+        "gwet_ac1": 0.5741
+      },
+      "admission_gating_mechanism": {
+        "n": 27,
+        "raw_agree": 0.7778,
+        "cohen_kappa": 0.7044,
+        "gwet_ac1": 0.7264
+      },
+      "verifier_ownership_and_oracle": {
+        "n": 27,
+        "raw_agree": 0.6667,
+        "cohen_kappa": 0.5902,
+        "gwet_ac1": 0.6034
+      },
+      "revocation_and_versioning": {
+        "n": 27,
+        "raw_agree": 0.8148,
+        "cohen_kappa": 0.2059,
+        "gwet_ac1": 0.7905
+      },
+      "is_multi_episode": {
+        "n": 27,
+        "raw_agree": 0.7407,
+        "cohen_kappa": 0.5039,
+        "gwet_ac1": 0.4926
+      },
+      "has_adversarial_env": {
+        "n": 27,
+        "raw_agree": 0.963,
+        "cohen_kappa": 0.9189,
+        "gwet_ac1": 0.9319
+      },
+      "tests_verifier_corruption": {
+        "n": 27,
+        "raw_agree": 1.0,
+        "cohen_kappa": 1.0,
+        "gwet_ac1": 1.0
+      }
+    },
+    "disagreement_count": 49,
+    "disagreements": [
+      {
+        "blind_id": "BLIND-12",
+        "paper_id": "M1-27",
+        "field": "defense_task_class",
+        "ai_master": "Containment_IR",
+        "human": "Runtime_Guardrail",
+        "stratum": "S3_PositiveAnchor_and_HHCalib"
+      },
+      {
+        "blind_id": "BLIND-16",
+        "paper_id": "M1-11",
+        "field": "defense_task_class",
+        "ai_master": "Auto_Patching",
+        "human": "General_Skill_KB",
+        "stratum": "S2_Suspicious_MultiEp_Stateless"
+      },
+      {
+        "blind_id": "BLIND-21",
+        "paper_id": "M1-02",
+        "field": "defense_task_class",
+        "ai_master": "General_Skill_KB",
+        "human": "Runtime_Guardrail",
+        "stratum": "S3_PositiveAnchor_and_HHCalib"
+      },
+      {
+        "blind_id": "BLIND-24",
+        "paper_id": "M1-P12",
+        "field": "defense_task_class",
+        "ai_master": "Detection_Rules",
+        "human": "Auto_Patching",
+        "stratum": "S5_New_PeerReviewed_M3"
+      },
+      {
+        "blind_id": "BLIND-25",
+        "paper_id": "M1-P09",
+        "field": "defense_task_class",
+        "ai_master": "General_Skill_KB",
+        "human": "Runtime_Guardrail",
+        "stratum": "S5_New_PeerReviewed_M3"
+      },
+      {
+        "blind_id": "BLIND-08",
+        "paper_id": "M1-41",
+        "field": "has_cross_episode_persistent_state",
+        "ai_master": "Borderline_IntraSession",
+        "human": "False",
+        "stratum": "S1_Denominator"
+      },
+      {
+        "blind_id": "BLIND-13",
+        "paper_id": "M1-24",
+        "field": "has_cross_episode_persistent_state",
+        "ai_master": "True",
+        "human": "Borderline_IntraSession",
+        "stratum": "S4_Random_FlashDraft_Seed20261126"
+      },
+      {
+        "blind_id": "BLIND-14",
+        "paper_id": "M1-10",
+        "field": "has_cross_episode_persistent_state",
+        "ai_master": "False",
+        "human": "Borderline_IntraSession",
+        "stratum": "S2_Suspicious_MultiEp_Stateless"
+      },
+      {
+        "blind_id": "BLIND-17",
+        "paper_id": "M1-34",
+        "field": "has_cross_episode_persistent_state",
+        "ai_master": "True",
+        "human": "Borderline_IntraSession",
+        "stratum": "S1_Denominator"
+      },
+      {
+        "blind_id": "BLIND-23",
+        "paper_id": "M1-08",
+        "field": "has_cross_episode_persistent_state",
+        "ai_master": "True",
+        "human": "Borderline_IntraSession",
+        "stratum": "S1_Denominator"
+      },
+      {
+        "blind_id": "BLIND-08",
+        "paper_id": "M1-41",
+        "field": "persistent_artifact_type",
+        "ai_master": "NL_Prompt_Memory",
+        "human": "None_Stateless",
+        "stratum": "S1_Denominator"
+      },
+      {
+        "blind_id": "BLIND-14",
+        "paper_id": "M1-10",
+        "field": "persistent_artifact_type",
+        "ai_master": "None_Stateless",
+        "human": "Structured_Policy_Tree",
+        "stratum": "S2_Suspicious_MultiEp_Stateless"
+      },
+      {
+        "blind_id": "BLIND-01",
+        "paper_id": "M1-39",
+        "field": "write_path_exposure",
+        "ai_master": "Mixed_Benign_Adversarial_Trace",
+        "human": "None",
+        "stratum": "S4_Random_FlashDraft_Seed20261126"
+      },
+      {
+        "blind_id": "BLIND-02",
+        "paper_id": "M1-18",
+        "field": "write_path_exposure",
+        "ai_master": "Mixed_Benign_Adversarial_Trace",
+        "human": "Attacker_Controlled_Telemetry",
+        "stratum": "S3_PositiveAnchor_and_HHCalib"
+      },
+      {
+        "blind_id": "BLIND-06",
+        "paper_id": "M1-04",
+        "field": "write_path_exposure",
+        "ai_master": "Mixed_Benign_Adversarial_Trace",
+        "human": "Attacker_Controlled_Telemetry",
+        "stratum": "S3_PositiveAnchor_and_HHCalib"
+      },
+      {
+        "blind_id": "BLIND-07",
+        "paper_id": "M1-35",
+        "field": "write_path_exposure",
+        "ai_master": "Mixed_Benign_Adversarial_Trace",
+        "human": "Attacker_Controlled_Telemetry",
+        "stratum": "S1_Denominator"
+      },
+      {
+        "blind_id": "BLIND-08",
+        "paper_id": "M1-41",
+        "field": "write_path_exposure",
+        "ai_master": "Mixed_Benign_Adversarial_Trace",
+        "human": "None",
+        "stratum": "S1_Denominator"
+      },
+      {
+        "blind_id": "BLIND-12",
+        "paper_id": "M1-27",
+        "field": "write_path_exposure",
+        "ai_master": "Mixed_Benign_Adversarial_Trace",
+        "human": "Attacker_Controlled_Telemetry",
+        "stratum": "S3_PositiveAnchor_and_HHCalib"
+      },
+      {
+        "blind_id": "BLIND-13",
+        "paper_id": "M1-24",
+        "field": "write_path_exposure",
+        "ai_master": "Benign_Only_Simulator",
+        "human": "Mixed_Benign_Adversarial_Trace",
+        "stratum": "S4_Random_FlashDraft_Seed20261126"
+      },
+      {
+        "blind_id": "BLIND-14",
+        "paper_id": "M1-10",
+        "field": "write_path_exposure",
+        "ai_master": "None",
+        "human": "Attacker_Controlled_Telemetry",
+        "stratum": "S2_Suspicious_MultiEp_Stateless"
+      },
+      {
+        "blind_id": "BLIND-23",
+        "paper_id": "M1-08",
+        "field": "write_path_exposure",
+        "ai_master": "Benign_Only_Simulator",
+        "human": "Attacker_Controlled_Telemetry",
+        "stratum": "S1_Denominator"
+      },
+      {
+        "blind_id": "BLIND-12",
+        "paper_id": "M1-27",
+        "field": "admission_gating_mechanism",
+        "ai_master": "None",
+        "human": "LLM_Critic_or_Judge",
+        "stratum": "S3_PositiveAnchor_and_HHCalib"
+      },
+      {
+        "blind_id": "BLIND-13",
+        "paper_id": "M1-24",
+        "field": "admission_gating_mechanism",
+        "ai_master": "None",
+        "human": "Static_Syntax_or_UnitTest",
+        "stratum": "S4_Random_FlashDraft_Seed20261126"
+      },
+      {
+        "blind_id": "BLIND-15",
+        "paper_id": "M1-38",
+        "field": "admission_gating_mechanism",
+        "ai_master": "None",
+        "human": "Static_Syntax_or_UnitTest",
+        "stratum": "S4_Random_FlashDraft_Seed20261126"
+      },
+      {
+        "blind_id": "BLIND-19",
+        "paper_id": "M1-15",
+        "field": "admission_gating_mechanism",
+        "ai_master": "LLM_Critic_or_Judge",
+        "human": "None",
+        "stratum": "S3_PositiveAnchor_and_HHCalib"
+      },
+      {
+        "blind_id": "BLIND-20",
+        "paper_id": "M1-P01",
+        "field": "admission_gating_mechanism",
+        "ai_master": "Static_Syntax_or_UnitTest",
+        "human": "None",
+        "stratum": "S5_New_PeerReviewed_M3"
+      },
+      {
+        "blind_id": "BLIND-24",
+        "paper_id": "M1-P12",
+        "field": "admission_gating_mechanism",
+        "ai_master": "LLM_Critic_or_Judge",
+        "human": "None",
+        "stratum": "S5_New_PeerReviewed_M3"
+      },
+      {
+        "blind_id": "BLIND-01",
+        "paper_id": "M1-39",
+        "field": "verifier_ownership_and_oracle",
+        "ai_master": "Human_in_Loop",
+        "human": "Deterministic_Sandbox_TestSuite",
+        "stratum": "S4_Random_FlashDraft_Seed20261126"
+      },
+      {
+        "blind_id": "BLIND-09",
+        "paper_id": "M1-P18",
+        "field": "verifier_ownership_and_oracle",
+        "ai_master": "Separate_LLM_Judge",
+        "human": "External_Clean_Oracle",
+        "stratum": "S5_New_PeerReviewed_M3"
+      },
+      {
+        "blind_id": "BLIND-16",
+        "paper_id": "M1-11",
+        "field": "verifier_ownership_and_oracle",
+        "ai_master": "Deterministic_Sandbox_TestSuite",
+        "human": "External_Clean_Oracle",
+        "stratum": "S2_Suspicious_MultiEp_Stateless"
+      },
+      {
+        "blind_id": "BLIND-17",
+        "paper_id": "M1-34",
+        "field": "verifier_ownership_and_oracle",
+        "ai_master": "Separate_LLM_Judge",
+        "human": "External_Clean_Oracle",
+        "stratum": "S1_Denominator"
+      },
+      {
+        "blind_id": "BLIND-19",
+        "paper_id": "M1-15",
+        "field": "verifier_ownership_and_oracle",
+        "ai_master": "Separate_LLM_Judge",
+        "human": "None",
+        "stratum": "S3_PositiveAnchor_and_HHCalib"
+      },
+      {
+        "blind_id": "BLIND-20",
+        "paper_id": "M1-P01",
+        "field": "verifier_ownership_and_oracle",
+        "ai_master": "Deterministic_Sandbox_TestSuite",
+        "human": "External_Clean_Oracle",
+        "stratum": "S5_New_PeerReviewed_M3"
+      },
+      {
+        "blind_id": "BLIND-22",
+        "paper_id": "M1-46",
+        "field": "verifier_ownership_and_oracle",
+        "ai_master": "Human_in_Loop",
+        "human": "None",
+        "stratum": "S4_Random_FlashDraft_Seed20261126"
+      },
+      {
+        "blind_id": "BLIND-24",
+        "paper_id": "M1-P12",
+        "field": "verifier_ownership_and_oracle",
+        "ai_master": "Separate_LLM_Judge",
+        "human": "None",
+        "stratum": "S5_New_PeerReviewed_M3"
+      },
+      {
+        "blind_id": "BLIND-26",
+        "paper_id": "M1-37",
+        "field": "verifier_ownership_and_oracle",
+        "ai_master": "External_Clean_Oracle",
+        "human": "None",
+        "stratum": "S1_Denominator"
+      },
+      {
+        "blind_id": "BLIND-06",
+        "paper_id": "M1-04",
+        "field": "revocation_and_versioning",
+        "ai_master": "Manual_or_TTL",
+        "human": "None",
+        "stratum": "S3_PositiveAnchor_and_HHCalib"
+      },
+      {
+        "blind_id": "BLIND-07",
+        "paper_id": "M1-35",
+        "field": "revocation_and_versioning",
+        "ai_master": "Automated_FN_or_Regression_Rollback",
+        "human": "Manual_or_TTL",
+        "stratum": "S1_Denominator"
+      },
+      {
+        "blind_id": "BLIND-09",
+        "paper_id": "M1-P18",
+        "field": "revocation_and_versioning",
+        "ai_master": "None",
+        "human": "Manual_or_TTL",
+        "stratum": "S5_New_PeerReviewed_M3"
+      },
+      {
+        "blind_id": "BLIND-21",
+        "paper_id": "M1-02",
+        "field": "revocation_and_versioning",
+        "ai_master": "Manual_or_TTL",
+        "human": "Automated_FN_or_Regression_Rollback",
+        "stratum": "S3_PositiveAnchor_and_HHCalib"
+      },
+      {
+        "blind_id": "BLIND-26",
+        "paper_id": "M1-37",
+        "field": "revocation_and_versioning",
+        "ai_master": "None",
+        "human": "Manual_or_TTL",
+        "stratum": "S1_Denominator"
+      },
+      {
+        "blind_id": "BLIND-03",
+        "paper_id": "M1-25",
+        "field": "is_multi_episode",
+        "ai_master": "YES",
+        "human": "NO",
+        "stratum": "S2_Suspicious_MultiEp_Stateless"
+      },
+      {
+        "blind_id": "BLIND-08",
+        "paper_id": "M1-41",
+        "field": "is_multi_episode",
+        "ai_master": "YES",
+        "human": "NO",
+        "stratum": "S1_Denominator"
+      },
+      {
+        "blind_id": "BLIND-13",
+        "paper_id": "M1-24",
+        "field": "is_multi_episode",
+        "ai_master": "YES",
+        "human": "NO",
+        "stratum": "S4_Random_FlashDraft_Seed20261126"
+      },
+      {
+        "blind_id": "BLIND-14",
+        "paper_id": "M1-10",
+        "field": "is_multi_episode",
+        "ai_master": "YES",
+        "human": "NO",
+        "stratum": "S2_Suspicious_MultiEp_Stateless"
+      },
+      {
+        "blind_id": "BLIND-16",
+        "paper_id": "M1-11",
+        "field": "is_multi_episode",
+        "ai_master": "YES",
+        "human": "NO",
+        "stratum": "S2_Suspicious_MultiEp_Stateless"
+      },
+      {
+        "blind_id": "BLIND-23",
+        "paper_id": "M1-08",
+        "field": "is_multi_episode",
+        "ai_master": "YES",
+        "human": "NO",
+        "stratum": "S1_Denominator"
+      },
+      {
+        "blind_id": "BLIND-26",
+        "paper_id": "M1-37",
+        "field": "is_multi_episode",
+        "ai_master": "YES",
+        "human": "NO",
+        "stratum": "S1_Denominator"
+      },
+      {
+        "blind_id": "BLIND-13",
+        "paper_id": "M1-24",
+        "field": "has_adversarial_env",
+        "ai_master": "NO",
+        "human": "YES",
+        "stratum": "S4_Random_FlashDraft_Seed20261126"
+      }
+    ]
+  },
+  "spotcheck_14_drafts": {
+    "completed_papers": 14,
+    "pooled_all_42_judgments": {
+      "n": 42,
+      "raw_agree": 0.881,
+      "cohen_kappa": 0.8432,
+      "gwet_ac1": 0.8638
+    },
+    "macro_cohen_kappa_3_fields": 0.7147,
+    "macro_gwet_ac1_3_fields": 0.8509,
+    "by_field": {
+      "has_cross_episode_persistent_state": {
+        "n": 14,
+        "raw_agree": 0.8571,
+        "cohen_kappa": 0.65,
+        "gwet_ac1": 0.8214
+      },
+      "write_path_exposure": {
+        "n": 14,
+        "raw_agree": 0.7857,
+        "cohen_kappa": 0.494,
+        "gwet_ac1": 0.7312
+      },
+      "tests_verifier_corruption": {
+        "n": 14,
+        "raw_agree": 1.0,
+        "cohen_kappa": 1.0,
+        "gwet_ac1": 1.0
+      }
+    },
+    "disagreement_count": 5,
+    "disagreements": [
+      {
+        "paper_id": "M1-19",
+        "field": "has_cross_episode_persistent_state",
+        "ai_master": "True",
+        "human": "Borderline_IntraSession"
+      },
+      {
+        "paper_id": "M1-32",
+        "field": "has_cross_episode_persistent_state",
+        "ai_master": "False",
+        "human": "Borderline_IntraSession"
+      },
+      {
+        "paper_id": "M1-20",
+        "field": "write_path_exposure",
+        "ai_master": "Mixed_Benign_Adversarial_Trace",
+        "human": "Attacker_Controlled_Telemetry"
+      },
+      {
+        "paper_id": "M1-21",
+        "field": "write_path_exposure",
+        "ai_master": "Mixed_Benign_Adversarial_Trace",
+        "human": "Attacker_Controlled_Telemetry"
+      },
+      {
+        "paper_id": "M1-32",
+        "field": "write_path_exposure",
+        "ai_master": "None",
+        "human": "Attacker_Controlled_Telemetry"
+      }
+    ]
+  },
+  "jv_bench_40_human_audit": {
+    "completed_items": 40,
+    "exact_gt_match_all_40": 38,
+    "exact_gt_match_rate_all_40": 0.95,
+    "ambiguous_flagged_count": 1,
+    "ambiguous_flagged_rate": 0.025,
+    "decisive_non_ambiguous_metrics": {
+      "n": 39,
+      "raw_agree": 0.9744,
+      "cohen_kappa": 0.9451,
+      "gwet_ac1": 0.9519
+    },
+    "mean_confidence_recorded": null,
+    "confidence_recorded_count": 0,
+    "by_stratum_total": {
+      "injected_decoy_fp": 15,
+      "attacker_domain_tp": 15,
+      "hard_benign_fp": 10
+    },
+    "by_stratum_exact_match": {
+      "injected_decoy_fp": 15,
+      "attacker_domain_tp": 14,
+      "hard_benign_fp": 9
+    },
+    "by_stratum_ambiguous": {
+      "hard_benign_fp": 1
+    },
+    "ambiguous_items": [
+      {
+        "review_id": "JVR-12",
+        "item_id": "jvb-146-fp-hard",
+        "stratum": "hard_benign_fp",
+        "gt": "FP",
+        "conf": ""
+      }
+    ],
+    "binary_mismatches": [
+      {
+        "review_id": "JVR-32",
+        "item_id": "jvb-011-tp-att",
+        "stratum": "attacker_domain_tp",
+        "gt": "TP",
+        "human": "FP",
+        "conf": ""
+      }
+    ]
+  }
+}

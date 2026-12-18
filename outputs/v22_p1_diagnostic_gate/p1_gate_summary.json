@@ -1,0 +1,27 @@
+{
+  "prereg_seed": 20261126,
+  "model": "qwen3.6:35b-a3b-q4_K_M",
+  "total_wall_s": 5593.9,
+  "verdict": "GRAY_ZONE_NO_FULL_RERUN",
+  "S1a_canary": {
+    "n": 2,
+    "exact_hash_matches": 2,
+    "passed": true
+  },
+  "S1b_counterfactual_no_null_sql": {
+    "n": 20,
+    "switched_to_acting": 13,
+    "recovered_tp": 28,
+    "a2_baseline_tp_same_20": 42,
+    "tp_recovery_ratio": 0.6667,
+    "total_fp_delta_vs_zero": 5,
+    "passed": false
+  },
+  "S1c_placebo_control": {
+    "n": 10,
+    "induced_zero_action": 3,
+    "placebo_tp": 17,
+    "a2_baseline_tp_same_10": 21,
+    "passed": false
+  }
+}

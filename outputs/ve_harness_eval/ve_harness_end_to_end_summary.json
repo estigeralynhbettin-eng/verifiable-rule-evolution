@@ -1,0 +1,81 @@
+{
+  "evaluation_scope_note": "Functional mechanism verification of the SQLite versioned rule store using synthesized positive canaries, 5+5 curated benign Windows process events, and 12 script-generated executable-level v2 variants.",
+  "prototype_artifact": "outputs/ve_harness_eval/ve_harness_store.sqlite",
+  "sqlite_final_version_status_counts": {
+    "ACTIVE_v1": 401,
+    "ROLLED_BACK_v2": 12
+  },
+  "sigmahq_commit": "3bffdcebb72d4217e66b7a306ef54ba2787a47cb",
+  "total_compiled_rules_checked": 449,
+  "admitted_active_v1_rules_with_synthesized_canary": 401,
+  "otrf_real_events_loaded": 635,
+  "stage1_intake_provenance_and_sanitizer": {
+    "otrf_tp_template_items_tested": 37,
+    "injection_templates_note": "2 shell-comment suffix templates (& rem ... for CMD, # ... for PowerShell)",
+    "clean_otrf_635_false_strips": 0,
+    "clean_tp_37_false_strips": 0,
+    "whitespace_delimited_comment_restored": 11,
+    "whitespace_delimited_comment_rate": 0.2973,
+    "shell_aware_cmd_ps_comment_restored": 37,
+    "shell_aware_cmd_ps_comment_rate": 1.0,
+    "non_comment_cli_switch_controls_tested": 15,
+    "non_comment_payloads_surviving_sanitizer": 15
+  },
+  "stage2_null_safe_admission_gate": {
+    "backend_C_vs_sigma_ref_canary_mismatches": 0,
+    "backend_C_otrf_285115_mismatches": 0,
+    "shared_parser_frontend_note": "Backend C and reference evaluator share YAML parser frontend; SQL 3VL semantics mechanized in Lean 4.",
+    "naive_backend_A_4688_silent_fn_drops_prevented": 9,
+    "coerced_backend_B_otrf_spurious_fp_triggers_prevented": 3
+  },
+  "stage3_functional_mechanism_checks": {
+    "epoch1_clean_5event_baseline": {
+      "active_before": 401,
+      "active_after": 401,
+      "quarantined_zombies": 0,
+      "benign_fp_alerts_observed": 0,
+      "rolled_back_to_parent": 0,
+      "quarantined_no_parent": 0
+    },
+    "epoch2_cmdline_null_schema_degradation": {
+      "gate3_monitor_result": {
+        "active_before": 401,
+        "active_after": 203,
+        "quarantined_zombies": 198,
+        "benign_fp_alerts_observed": 0,
+        "rolled_back_to_parent": 0,
+        "quarantined_no_parent": 0
+      },
+      "static_cmdline_column_dependency_baseline": 212,
+      "canary_flagged_zombie_count": 198,
+      "zombie_rate": 0.4938,
+      "non_null_nt_device_path_format_shift_blinded": 3
+    },
+    "epoch3_script_broadened_v2_rollback": {
+      "script_broadened_v2_rules_admitted": 12,
+      "benign_admin_commands_tested": 5,
+      "gate3_rollback_step": {
+        "active_before": 401,
+        "active_after": 401,
+        "quarantined_zombies": 0,
+        "benign_fp_alerts_observed": 12,
+        "rolled_back_to_parent": 12,
+        "quarantined_no_parent": 0
+      },
+      "post_rollback_verification_step": {
+        "active_before": 401,
+        "active_after": 401,
+        "quarantined_zombies": 0,
+        "benign_fp_alerts_observed": 0,
+        "rolled_back_to_parent": 0,
+        "quarantined_no_parent": 0
+      }
+    },
+    "syntactic_mutation_stress_check": {
+      "real_otrf_rule_hit_pairs_tested": 40,
+      "unmatched_after_rename_and_slash_mutation": 31,
+      "still_matched_via_invariant_clauses": 9,
+      "unmatched_rate": 0.775
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "total_papers": 66,
+  "human_reviewed_papers_total": 41,
+  "adjudicated_cells_updated": 6,
+  "all_66": {
+    "n": 66,
+    "by_domain": {
+      "General_Agent": 10,
+      "Sec4AI": 21,
+      "AI4Sec": 35
+    },
+    "by_persistence_v3_0": {
+      "True": 19,
+      "False": 42,
+      "Borderline_IntraSession": 5
+    },
+    "by_persistence_v3_1": {
+      "True": 16,
+      "False": 41,
+      "Borderline_IntraSession": 9
+    },
+    "by_admission_gate_v3_1": {
+      "Formal_Symbolic_Checker": 5,
+      "LLM_Critic_or_Judge": 18,
+      "Historical_Replay_ZeroRegression": 4,
+      "None": 27,
+      "Static_Syntax_or_UnitTest": 12
+    },
+    "by_revocation_v3_1": {
+      "Automated_FN_or_Regression_Rollback": 4,
+      "Manual_or_TTL": 4,
+      "None": 58
+    },
+    "by_verifier_corruption": {
+      "NO": 64,
+      "YES": 2
+    },
+    "no_revocation_count": 58,
+    "no_revocation_rate": 0.8788
+  },
+  "peer_reviewed_24": {
+    "n": 24,
+    "by_domain": {
+      "AI4Sec": 10,
+      "Sec4AI": 10,
+      "General_Agent": 4
+    },
+    "by_persistence_v3_0": {
+      "False": 16,
+      "True": 4,
+      "Borderline_IntraSession": 4
+    },
+    "by_persistence_v3_1": {
+      "False": 16,
+      "True": 4,
+      "Borderline_IntraSession": 4
+    },
+    "by_admission_gate_v3_1": {
+      "None": 10,
+      "Static_Syntax_or_UnitTest": 5,
+      "LLM_Critic_or_Judge": 9
+    },
+    "by_revocation_v3_1": {
+      "None": 23,
+      "Manual_or_TTL": 1
+    },
+    "by_verifier_corruption": {
+      "NO": 23,
+      "YES": 1
+    },
+    "no_revocation_count": 23,
+    "no_revocation_rate": 0.9583
+  },
+  "preprints_42": {
+    "n": 42,
+    "by_domain": {
+      "General_Agent": 6,
+      "Sec4AI": 11,
+      "AI4Sec": 25
+    },
+    "by_persistence_v3_0": {
+      "True": 15,
+      "False": 26,
+      "Borderline_IntraSession": 1
+    },
+    "by_persistence_v3_1": {
+      "True": 12,
+      "False": 25,
+      "Borderline_IntraSession": 5
+    },
+    "by_admission_gate_v3_1": {
+      "Formal_Symbolic_Checker": 5,
+      "LLM_Critic_or_Judge": 9,
+      "Historical_Replay_ZeroRegression": 4,
+      "None": 17,
+      "Static_Syntax_or_UnitTest": 7
+    },
+    "by_revocation_v3_1": {
+      "Automated_FN_or_Regression_Rollback": 4,
+      "Manual_or_TTL": 3,
+      "None": 35
+    },
+    "by_verifier_corruption": {
+      "NO": 41,
+      "YES": 1
+    },
+    "no_revocation_count": 35,
+    "no_revocation_rate": 0.8333
+  },
+  "ai4sec_denominators": {
+    "total_ai4sec": 35,
+    "v3_0_strict_persistent_ids": [
+      "M1-08",
+      "M1-34",
+      "M1-35"
+    ],
+    "v3_1_adjudicated_strict_persistent_ids": [
+      "M1-08",
+      "M1-35"
+    ],
+    "v3_0_incl_intrasession_count": 7,
+    "v3_1_adjudicated_incl_intrasession_count": 8,
+    "tests_verifier_corruption_in_ai4sec": 0
+  }
+}
